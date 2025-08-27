@@ -68,8 +68,17 @@ gpFinalize();
 
 ## License
 
-MIT License
+MIT License - see [LICENSE](LICENSE) file for details.
 
 ## Contributing
 
 Contributions are welcome! Please feel free to submit a Pull Request.
+
+## Author
+
+**Benjamin Huang** - [GitHub Profile](https://github.com/YOUR_USERNAME)
+
+## Acknowledgments
+
+- Built with CUDA for high-performance GPU computing
+- Implements classic graph algorithms with modern parallel processing techniques

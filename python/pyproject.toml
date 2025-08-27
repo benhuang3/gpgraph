@@ -1,0 +1,9 @@
+[build-system]
+requires = ["scikit-build-core", "pybind11"]
+build-backend = "scikit_build_core.build"
+
+[project]
+name = "gpgraph"
+version = "0.1.0"
+description = "CUDA Graph Processing in Python"
+requires-python = ">=3.8"
